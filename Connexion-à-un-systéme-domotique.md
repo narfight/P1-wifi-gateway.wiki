@@ -15,30 +15,34 @@ Le module **DSMR Reader** va scruter le serveur MQTT à la recherche de "dsmr" �
 Vous êtes obligé d'avoir le MQTT installé sur votre Home Assistant. Vous pouvez placer le fichier [mqtt-P1Meter.yaml](https://github.com/narfight/P1-wifi-gateway/blob/main/Documentation/Home%20Assistant/mqtt-P1Meter.yaml) à coté de **configuration.yaml** et modifier votre **configuration.yaml** pour ajouter tout en bas du fichier `mqtt: !include mqtt-P1Meter.yaml`
 
 # Domoticz
-> **Note** : Domoticz n'est pas la solution recommande. Le module n'est pas testé sur cette plateforme et aucun développement n'est prévu
-## Dans Domoticz
-1. Ouvrez Domoticz et aller dans **Configuration** --> **Hardware**
-2. **Si vous n'avez pas déjà un Dummy device** : Ajoutez un **Dummy (Does nothing, use for virtual swithes only)**:
 
-![image](https://github.com/user-attachments/assets/857daaf1-0688-4afd-b5fd-6316f89a6192)
+> **Note** : Domoticz n'est pas la solution recommandée. Le module n'est pas testé sur cette plateforme, et aucun développement spécifique n'est prévu.
 
-3. Cliquer sur **Create Virtual Sensors** :
+## Configuration dans Domoticz
 
-![image](https://github.com/user-attachments/assets/60491cf6-15ad-4b63-95dd-fa4410874739)
+1. Ouvrez Domoticz et allez dans **Configuration** --> **Hardware**.
+2. **Si vous n'avez pas déjà un Dummy device** : Ajoutez un périphérique **Dummy (Does nothing, use for virtual switches only)**.
 
-4. Ajouter une capteur de type "Gas" pour le Gas :
+   ![Ajouter un Dummy](https://github.com/user-attachments/assets/857daaf1-0688-4afd-b5fd-6316f89a6192)
 
-![image](https://github.com/user-attachments/assets/368412d3-f737-4e82-99d1-94a26837cd1d)
+3. Cliquez sur **Create Virtual Sensors**.
 
-5. Ajouter un capteur de type "P1 Smart Meter (Electric)" pour l'électricité :
+   ![Créer des capteurs virtuels](https://github.com/user-attachments/assets/60491cf6-15ad-4b63-95dd-fa4410874739)
 
-![image](https://github.com/user-attachments/assets/a4cfe6ef-c3e4-4358-a0e1-a676522e7ae1)
+4. Ajoutez un capteur de type "Gas" pour les relevés de gaz.
 
-6. Prenez note des Idx des capteurs dans Domoticz pour les introduires dans la configuration du module
+   ![Capteur Gaz](https://github.com/user-attachments/assets/368412d3-f737-4e82-99d1-94a26837cd1d)
+
+5. Ajoutez un capteur de type "P1 Smart Meter (Electric)" pour les relevés électriques.
+
+   ![Capteur Électricité](https://github.com/user-attachments/assets/a4cfe6ef-c3e4-4358-a0e1-a676522e7ae1)
+
+6. Prenez note des Idx des capteurs créés dans Domoticz pour les renseigner dans la configuration du module.
 
 ## Activation du lien Domoticz
 
-Dans le menu **Configuration**, dans la section **Paramètres Domoticz** :
-1. Cochez **Envoyer à Domoticz ?**
-2. Configurer le IP, port et Idx de Domoticz
-3. Cliquez sur **Sauvegarder**
+Dans le menu **Configuration**, sous la section **Paramètres Domoticz** :
+
+1. Cochez **Envoyer à Domoticz ?**.
+2. Configurez l’adresse IP, le port et les Idx de Domoticz.
+3. Cliquez sur **Sauvegarder**.
