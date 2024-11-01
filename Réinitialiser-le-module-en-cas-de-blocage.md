@@ -14,4 +14,4 @@ Si vous avez perdu la connexion avec le module et souhaitez le réinitialiser ma
 10. Débranchez-le quand la LED bleue s’allume.
 11. Rebranchez finalement le module. Celui-ci devrait clignoter rapidement 20 fois pour indiquer que la réinitialisation a bien été effectuée.
 
-Vous pouvez ensuite vous connecter au réseau Wi-Fi du module pour procéder à la reconfiguration.
+Vous pouvez ensuite vous connecter au réseau Wi-Fi du module pour procéder à la reconfiguration. Voir la procédure [Comment configurer le module](./Comment-configurer-le-module)
