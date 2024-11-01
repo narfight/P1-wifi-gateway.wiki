@@ -12,6 +12,8 @@ Il est conseillé d'utiliser le programme [Putty](https://www.putty.org/) pour s
 
 > **Note** : Le module n'autorise que 5 connexions simultanées.
 
+> **Note** : Après 5 minutes d'inactivité, le module déconnecte le client Telnet.
+
 ## Commandes
 
 ### `exit`
