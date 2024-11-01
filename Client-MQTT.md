@@ -1,5 +1,3 @@
-# Client MQTT
-
 Le module peu utiliser le protocole MQTT pour envoyer des données à un serveur MQTT. Dans le menu **Configuration**, dans la section **Paramètres MQTT**, cochez **Activer le protocole MQTT ?** et cliquez sur **Sauvegarder**.
 
 ## Champs de configuration
