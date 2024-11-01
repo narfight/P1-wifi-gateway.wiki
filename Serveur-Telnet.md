@@ -15,14 +15,14 @@ Il est conseillé d'utiliser le programme [Putty](https://www.putty.org/) pour s
 ### `exit`
 Ferme la connexion Telnet.
 
-### `reboot`
-Demande au module de redémarrer.
+### `help`
+Affiche les commandes disponibles.
 
 ### `raw`
 Affiche dans la console Telnet le dernier datagramme reçu sur le port P1 sans aucune modification.
 
-### `help`
-Affiche les commandes disponibles.
-
 ### `read`
 Demande une lecture immédiate du datagramme sur le port P1.
+
+### `reboot`
+Demande au module de redémarrer.
