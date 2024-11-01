@@ -1,6 +1,8 @@
-# Configuration
+# Activation du serveur Telnet
 
 Dans le menu **Configuration**, dans la section **Paramètres Telnet**, cochez **Activer le port Telnet (23)** et cliquez sur **Sauvegarder**.
+
+Vous avez la possibilité d'afficher les messages de log en activant l'option **Debug via Telnet ?**
 
 Au redémarrage du module, le port 23 sera en écoute pour une connexion.
 
